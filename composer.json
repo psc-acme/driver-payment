@@ -1,0 +1,39 @@
+{
+    "name": "psc-acme/driver-payment",
+    "description": "Package driver-payment for psc-acme organization",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\DriverPayment\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.2",
+        "league/commonmark": "^2.0",
+        "brick/math": "^0.12",
+        "nesbot/carbon": "^2.72"
+    },
+    "require-dev": {
+        "symfony/phpunit-bridge": "^7.0",
+        "phpstan/phpstan-symfony": "^1.0",
+        "friendsofphp/php-cs-fixer": "^3.0"
+    },
+    "minimum-stability": "stable",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
